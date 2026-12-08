@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: resume-frontend:local
+          image: tanykr17/resume-frontend:v4
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
