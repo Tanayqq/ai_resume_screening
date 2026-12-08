@@ -16,8 +16,8 @@ spec:
     spec:
       containers:
         - name: backend
-          image: resume-backend:local
-          imagePullPolicy: IfNotPresent   # use the image already loaded into kind, don't try to pull from a registry
+          image: tanykr17/resume-backend:v4
+          imagePullPolicy: IfNotPresent   # pulled from Docker Hub (pushed by Jenkins), then cached on the node
           ports:
             - containerPort: 8000
           resources:
